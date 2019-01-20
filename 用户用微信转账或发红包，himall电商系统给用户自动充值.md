@@ -6,9 +6,11 @@
 
 ### 1     电商平台后台设置微信机器人
 进入平台后台，进入系统，进入微信机器人，如下图：
+
 ![image002](https://user-images.githubusercontent.com/46446425/51442793-77a2ef00-1d1b-11e9-9164-6461de44c344.jpg)
 
 点击操作列的编辑按钮，进入编辑界面，如下图：
+
 ![image004](https://user-images.githubusercontent.com/46446425/51442802-8db0af80-1d1b-11e9-8fdb-d92169cebff2.jpg)
 
 输入微信机器人的账号、昵称、手机号、微信标识、访问令牌、版本号，上传微信机器人的个人二维码。其中微信标识可以跟测试机器人说一句话，然后从数据库中可以找到wx开头的字符串，这个字符串微信给微信用户分配的唯一标识。
@@ -16,7 +18,9 @@
 点击提交按钮，保存微信机器人信息入库。
 
 ### 2     买家在买家中心绑定微信
+
 进入买家中心，点击左侧的绑定微信菜单。如果电商系统有多个机器人，会全部列出来，默认选中第一个，多个微信机器人一般按好友数量由小到大排列。
+
 ![image006](https://user-images.githubusercontent.com/46446425/51442811-bcc72100-1d1b-11e9-9bab-0d017f8a77cd.jpg)
 ![image008](https://user-images.githubusercontent.com/46446425/51442807-a751f700-1d1b-11e9-8811-27b5aa0ab50b.jpg)
 ![image010](https://user-images.githubusercontent.com/46446425/51442816-cb153d00-1d1b-11e9-9d99-af1dc2126241.jpg)
@@ -26,21 +30,29 @@
 点击复制按钮，例如：Bind:13800138000，13800138000只是示例，一般是当前登录用户的登录账号。
 
 买家用自己的微信发送绑定信息给微信机器人，稍等一会，微信机器人会给买家回复一个验证码信息。
+
 ![image011](https://user-images.githubusercontent.com/46446425/51442824-dd8f7680-1d1b-11e9-81f8-6f6dabd15e7a.png)
+
 在绑定微信的网页上，在验证码输入框输入微信机器人提供的验证码，如下图，点击提交按钮：
+
 ![image012](https://user-images.githubusercontent.com/46446425/51442831-f566fa80-1d1b-11e9-9fe8-8e7c51fcd856.png)
+
 系统会自动绑定买家的微信标识和买家的登录账号。
 
 这时候，买家微信给微信机器人转账或发红包，电商系统会给买家自动充值。
+
 ![image014](https://user-images.githubusercontent.com/46446425/51442838-06177080-1d1c-11e9-91d0-ed7530e81869.jpg)
 
 我用买家微信给微信机器人发了1分钱的红包和2分钱的转账。
+
 ![image016](https://user-images.githubusercontent.com/46446425/51442843-16c7e680-1d1c-11e9-91b1-d75253ae3152.jpg)
 
 进入平台后台，进入会员，进入预存款管理，会员账号输入13800138000，点击搜索按钮，如下图：
+
 ![image018](https://user-images.githubusercontent.com/46446425/51442852-25ae9900-1d1c-11e9-9e6a-a9eca0decd23.jpg)
 
 点击操作列的“查看明细”
+
 ![image020](https://user-images.githubusercontent.com/46446425/51442858-34954b80-1d1c-11e9-8bcf-3b8ac50f5a86.jpg)
 
 能够看到买家通过微信转账，通过微信发红包，系统自动充值的明细记录。
